@@ -2,7 +2,7 @@
 
 Hi Rustaceans!
 
-I'm excited to announce [Nucleaze](https://github.com/jackdougle/nucleaze), a fast, multi-threaded bioinformatics tool that sorts DNA/RNA sequences based on k-mer similarity to reference sequences. At a high level, it builds an index of reference k-mers, checks if each read sequence contains a reference k-mers, and outputs matched and unmatched sequences.
+I'm excited to announce [Nucleaze](https://github.com/jackdougle/nucleaze), a fast, multi-threaded bioinformatics tool that sorts DNA/RNA sequences based on k-mer similarity to reference sequences. At a high level, it builds an index of reference k-mers, checks if each read sequence contains a reference k-mer, and outputs matched and unmatched sequences.
 
 It was primarily developed for the Nucleic Acid Observatory, and benchmarks show better performance against tools like BBDuk. I have some ideas on how to further accelerate Nucleaze, and I'd like to query the community on how to progress. This project is my only Rust experience, so I'd be ecstatic if more experienced developers could review the ideas below and provide some direction (or contribute directly to the repository)!
 

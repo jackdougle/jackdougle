@@ -16,6 +16,6 @@
 
 — Coach Beard
 
-“When my grandad died, I spent everyday for a year praying I could get another chance to talk to him or see him again, and I got fuck all. However, it did make me realize that we only have this one life, and I don’t want to waste a second of it.”
+“When my grandad died, I spent every day for a year praying I could get another chance to talk to him or see him again, and I got fuck all. However, it did make me realize that we only have this one life, and I don’t want to waste a second of it.”
 
 — Roy Kent

@@ -9,7 +9,7 @@ Let’s say you’re deciding between two jobs. Job 1 is **handily more impactfu
 
 ### Impact at the cost of enjoyment
 
-Anecdotally, I feel like people think that increasing the amount you do for others *inherently* decreases your own valence (through a new self-imposed burden). I think this stems from a society-wide intuition that associates “doing good” with small-scale physical gestures (i.e. helping an old lady cross the street). Put crudely, such acts are admirable because someone experiences a bad thing so others can experience good things.
+Anecdotally, I feel like people think that increasing the amount you do for others *inherently* decreases your own valence (through a new self-imposed burden). I think this stems from a society-wide intuition that associates “doing good” with small-scale physical gestures (e.g. helping an old lady cross the street). Put crudely, such acts are admirable because someone experiences a bad thing so others can experience good things.
 
 This assumption is wrong. People generally feel **better** after doing good deeds, regardless of whether what they did was physically or mentally costly! In fact, I’d posit that people feel **better if they strain themselves more** when doing a good thing, assuming the outcome matches their effort.
 
@@ -31,7 +31,7 @@ To that, I’d concede that it could be possible you will only find consistent e
 
 Entrepreneurs generally start ventures because they’re interested in certain fields (e.g. gym founders generally like fitness). However, an entrepreneur’s work obligations almost immediately and permanently shift from their initial task of interest to a host of administrative duties like recruitment, project direction, and financial management. Despite this, founders generally grow to love their day-to-day more as their business progresses (assuming they find financial stability). Leading a venture lets entrepreneurs have greater impact, further a personal mission, and affect lives in ways they simply couldn't before; Demis Hassabis isn't sad he doesn't write code anymore.
 
-Put simply, you can become passionate about almost any line of work if you have the requisite motivation, and what’s more motivating than the idea of profoundly improving peoples’ lives?
+Put simply, you can become passionate about almost any line of work if you have the requisite motivation, and what’s more motivating than the idea of profoundly improving people’s lives?
 
 ### So…
 

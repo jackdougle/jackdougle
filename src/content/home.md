@@ -2,7 +2,7 @@
 
 Among other things, I love biology, philosophy, and video games.
 
-Currently, I'm trying to reduce AI-enabled biosecurity risks at Anthropic. Previously, I've [built software](https://users.rust-lang.org/t/introducing-nucleaze-fast-multi-threaded-k-mer-sequence-filtration/138630) for SecureBio, researched biopreparedness at Hadrian Biodefense, worked sequence screening standards at the Sequence Biosecurity Risk Consortium, and designed nucleic acid diagnostics at a Gates Foundation-backed startup.
+Currently, I'm trying to reduce AI-enabled biosecurity risks at Anthropic. Previously, I've [built software](https://users.rust-lang.org/t/introducing-nucleaze-fast-multi-threaded-k-mer-sequence-filtration/138630) for SecureBio, researched biopreparedness at Hadrian Biodefense, worked on sequence screening standards at the Sequence Biosecurity Risk Consortium, and designed nucleic acid diagnostics at a Gates Foundation-backed startup.
 
 ![](/me/side.jpeg)
 
