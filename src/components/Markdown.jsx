@@ -27,17 +27,17 @@ function useDarkMode() {
 }
 
 function buildComponents(isDark, { sectionHeadings = false } = {}) {
-  const sectionFont = "font-heading";
+  const sectionFont = "font-header font-semibold";
   const pageSectionClass =
-    `${sectionFont} mb-3 text-[calc(1.5rem-4pt-2px)] font-medium text-gray-900 sm:text-[calc(1.875rem-4pt-2px)] dark:text-white`;
-  const h3Class = `${sectionFont} text-[calc(1.25rem-2pt-2px)] font-medium text-gray-900 sm:text-[calc(1.5rem-2pt-2px)] md:text-[calc(1.875rem-2pt-2px)] dark:text-white`;
+    `${sectionFont} mb-3 text-[calc(1.5rem-4pt-2px)] text-gray-900 sm:text-[calc(1.875rem-4pt-2px)] dark:text-white`;
+  const h3Class = `${sectionFont} text-[calc(1.25rem-2pt-2px)] text-gray-900 sm:text-[calc(1.5rem-2pt-2px)] md:text-[calc(1.875rem-2pt-2px)] dark:text-white`;
   const blogH2SizeClass =
     `${sectionFont} text-[calc(1.5rem-2pt-2px)] text-gray-900 sm:text-[calc(1.875rem-2pt-2px)] md:text-[calc(2.25rem-2pt-2px)] dark:text-white`;
-  const blogH2Class = `${blogH2SizeClass} font-medium`;
+  const blogH2Class = blogH2SizeClass;
 
   return {
     h1: ({ children }) => (
-      <p className={`${sectionFont} text-[calc(1.875rem-2pt-2px)] font-light text-gray-900 sm:text-[calc(2.25rem-2pt-2px)] md:text-[calc(3rem-2pt-2px)] dark:text-white`}>
+      <p className={`${sectionFont} text-[calc(1.875rem-2pt-2px)] text-gray-900 sm:text-[calc(2.25rem-2pt-2px)] md:text-[calc(3rem-2pt-2px)] dark:text-white`}>
         {children}
       </p>
     ),
@@ -52,12 +52,12 @@ function buildComponents(isDark, { sectionHeadings = false } = {}) {
       ),
     h3: ({ children }) => <p className={h3Class}>{children}</p>,
     h4: ({ children }) => (
-      <p className={`${sectionFont} text-[calc(1.125rem-2pt-2px)] font-medium text-gray-900 sm:text-[calc(1.25rem-2pt-2px)] md:text-[calc(1.5rem-2pt-2px)] dark:text-white`}>
+      <p className={`${sectionFont} text-[calc(1.125rem-2pt-2px)] text-gray-900 sm:text-[calc(1.25rem-2pt-2px)] md:text-[calc(1.5rem-2pt-2px)] dark:text-white`}>
         {children}
       </p>
     ),
     h5: ({ children }) => (
-      <p className={`${sectionFont} text-[calc(1rem-2pt-2px)] font-light text-gray-900 sm:text-[calc(1.125rem-2pt-2px)] md:text-[calc(21px-2pt-2px)] dark:text-white`}>
+      <p className={`${sectionFont} text-[calc(1rem-2pt-2px)] text-gray-900 sm:text-[calc(1.125rem-2pt-2px)] md:text-[calc(21px-2pt-2px)] dark:text-white`}>
         {children}
       </p>
     ),

@@ -60,7 +60,7 @@ function Navbar({ onHeightChange }) {
           <div className="flex min-w-0 shrink-0 items-center">
             <Link
               to="/"
-              className={`font-heading font-medium leading-tight text-gray-900 transition hover:scale-[1.03] dark:text-white ${
+              className={`font-header font-semibold leading-tight text-gray-900 transition hover:scale-[1.03] dark:text-white ${
                 isMd
                   ? "text-[calc(1.875rem-2pt-1px)]"
                   : isSm
