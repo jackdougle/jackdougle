@@ -1,6 +1,7 @@
 import { useState } from "react"
 import { Navigate, Routes, Route, useLocation } from "react-router-dom"
 import { AnimatePresence } from "framer-motion"
+import { Analytics } from "@vercel/analytics/react"
 import ScrollToTop from "./ScrollToTop.jsx"
 import { useLayoutViewport } from "./hooks/useLayoutViewport.js"
 
@@ -30,6 +31,7 @@ function App() {
                     </AnimatePresence>
                 </main>
             </div>
+            <Analytics />
         </div>
     );
 }
